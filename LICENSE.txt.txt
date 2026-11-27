@@ -1,0 +1,8 @@
+Copyright (c) 2024 Chetna Sarvankar.
+
+All rights reserved.
+
+This project is presented for portfolio and educational purposes.
+
+Originally developed in 2024.
+Published on GitHub in 2026.

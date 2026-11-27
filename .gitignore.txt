@@ -1,0 +1,16 @@
+# Visual Studio generated files
+.vs/
+bin/
+obj/
+
+# User-specific Visual Studio files
+*.user
+*.suo
+*.csproj.user
+
+# Build output
+Debug/
+Release/
+
+# SQL Server transaction log
+*.ldf
